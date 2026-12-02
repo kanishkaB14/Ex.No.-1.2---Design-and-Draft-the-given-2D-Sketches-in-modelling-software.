@@ -18,7 +18,8 @@
 3. <img width="320" height="528" alt="Screenshot 2026-10-12 161501" src="https://github.com/user-attachments/assets/43e4c333-73e0-458e-b445-d1bb74390826" />
 
  4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 5.	![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
+ <img width="415" height="493" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/b70049e1-9d71-4d29-859e-9d52d885faac" />
+
 4. Draw the given 2D sketch using tools such as Line, Circle, Arc, Rectangle and Polygon.
 5. Make the required corrections to the sketch using editing tools like Trim, Mirror, Move and other modifying options.
 6. Use the Inspect tool to check the dimensions and ensure that the drawing matches the given measurements.
