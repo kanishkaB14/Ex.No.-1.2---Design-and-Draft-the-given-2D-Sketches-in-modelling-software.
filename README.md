@@ -15,7 +15,8 @@
  ## PROCEDURE
  1. Open Autodesk Fusion 360 and create a new design file.
 2. Select the Create Sketch option and choose the required plane for drawing.
-3. ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
+3. <img width="320" height="528" alt="Screenshot 2026-10-12 161501" src="https://github.com/user-attachments/assets/43e4c333-73e0-458e-b445-d1bb74390826" />
+
  4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
  5.	![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
 4. Draw the given 2D sketch using tools such as Line, Circle, Arc, Rectangle and Polygon.
